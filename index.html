@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
+<title>Compass Group, Chertsey screen (mock-up)</title>
+<link rel="stylesheet" href="screen.css?v=1798017733">
+<link rel="stylesheet" href="enquire.css?v=1798017733">
+</head>
+<body>
+<div class="screen" id="screen">
+  <main class="window">
+    <!-- Compass Group's logo file, shown as supplied: no recolouring, cropping or retyping. -->
+    <img class="logo" src="assets/compass-group-logo.png" alt="Compass Group">
+    <div class="head-right">
+      <p class="eyebrow">Live dashboard</p>
+      <p class="note">Mock-up: sites and live<br>rinses are simulated</p>
+    </div>
+
+    <section class="card hero">
+      <div class="row"><p class="label">Ultra-efficient <span>rinse cycles</span></p><p class="since">since 1st January 2026</p></div>
+      <p class="total" id="total">111,304</p>
+      <p class="plus show" id="plus">+1</p>
+      <div class="row road"><p>Our road to <b>200,000</b></p><p><b>56%</b></p></div>
+      <div class="bar"><u></u></div>
+    </section>
+
+    <section class="map">
+      <img class="land" src="assets/map.svg" alt="Map of the UK and Ireland">
+      <svg class="pins" id="pins" viewBox="0 -12 654 824" aria-hidden="true"></svg>
+      <svg class="link" viewBox="0 0 1092 764" aria-hidden="true"><path d="M510 602 H652"></path></svg>
+      <div class="now">
+        <p><i class="dot"></i><span id="now-when">Just now</span></p>
+        <b id="now-site">RA, Canary Wharf</b>
+      </div>
+      <ul class="sites" id="sites"></ul>
+      <div class="close-up">
+        <svg id="london" viewBox="0 0 442 260" aria-label="Close-up of London"></svg>
+        <p>London</p>
+      </div>
+    </section>
+
+    <section class="card ask">
+      <p class="q">Is your site on the map?</p>
+        <button class="touch" type="button" data-enquire>Touch here<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <img class="qr" src="assets/enquire-qr.svg" alt="QR code to add a site">
+    </section>
+
+    <nav class="dock" aria-label="Screen navigation">
+      <button class="on" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.500-6-6.500-11a6.500 6.500 0 0 1 13 0c0 5-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.300"/></svg>Live map</button>
+      <button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="8.500" cy="9.500" r="1.600"/><path d="M3 16.500l5-4.200 4 3.400 3-2.400 6 4.600"/></svg>Sites</button>
+      <button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.500h16M6 17v-6M12 17V5M18 17v-4"/></svg>Savings</button>
+      <button type="button" data-enquire><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 8v8M8 12h8"/></svg>Add site</button>
+    </nav>
+
+    <div class="enq" id="enq" aria-hidden="true">
+      <button class="enq-close" id="enq-close" type="button" aria-label="Close the form"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="enq-panel" id="enq-panel">
+        <p class="eyebrow">Is your site on the map?</p>
+        <h2 class="enq-title">Add your <span>site</span></h2>
+        <div class="enq-fields inter">
+          <div class="enq-field" data-name="name"><span class="enq-label">Name</span><span class="enq-text"></span><span class="enq-hint">Your name</span></div>
+          <div class="enq-field" data-name="email"><span class="enq-label">Email</span><span class="enq-text"></span><span class="enq-hint">you@company.com</span></div>
+          <div class="enq-field" data-name="site"><span class="enq-label">Your site</span><span class="enq-text"></span><span class="enq-hint">Site name and town</span></div>
+          <div class="enq-field enq-tall" data-name="comments"><span class="enq-label">Comments (optional)</span><span class="enq-text"></span><span class="enq-hint">Anything else we should know</span></div>
+        </div>
+        <p class="enq-err inter" id="enq-err" role="alert" hidden></p>
+        <button class="enq-send inter" id="enq-send" type="button">Send enquiry</button>
+        <div class="kb" id="kb"></div>
+      </div>
+      <div class="enq-thanks" id="enq-thanks" hidden>
+        <h2 class="enq-title">Thank <span>you</span></h2>
+        <p class="enq-lead inter">We have your details and will be in touch.</p>
+        <button class="enq-send inter" id="enq-done" type="button">Done</button>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="sites.js?v=1798017733"></script>
+<script src="screen.js?v=1798017733"></script>
+<script src="keyboard.js?v=1798017733"></script>
+<script src="enquire.js?v=1798017733"></script>
+<script src="self-update.js?v=1798017733"></script>
+</body>
+</html>
